@@ -6,6 +6,10 @@ In this tutorial, we are going to learn the entire process of building an RGB la
 - Electrical
   - Wiring
 - Software
-  - BLE
+  - Bluetooth
   - SwiftUI App
   - Firmware
+
+## Prerequisites
+
+Each section will present the recommended knowledge/experience at the beginning of the page, including helpful resources.

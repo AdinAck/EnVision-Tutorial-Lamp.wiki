@@ -6,26 +6,26 @@ A service is like an Object, it contains states, and represents some kind of dat
 
 Services contain **characteristics**, which are the states of the service. You can configure characteristics to be readable and writable.
 
-In the case of our lamp, we will have one service *Lamp* with three characteristics: *R*, *G*, and *B* (The red, blue, and green values).
+In the case of our lamp, we will have one service *Lamp* with three characteristics: *R*, *G*, and *B* (The red, green, and blue values).
 
 Here is a flowchart of how our BLE system will work:
 
 ```mermaid
 flowchart TD
-Peripheral --> Lamp
+P(Peripheral) --> L
     subgraph "Client (iPhone)"
-    C(Central Manager) --> Peripheral
+    C(Central Manager) --> P
     end
 
     subgraph "Server (ESP32)"
     subgraph Services
-    Lamp --> R
-    Lamp --> G
-    Lamp --> B
+    L(Lamp) --> R
+    L --> G
+    L --> B
     subgraph Characteristics
-    R
-    G
-    B
+    R(R)
+    G(G)
+    B(B)
     end
     end
     end
