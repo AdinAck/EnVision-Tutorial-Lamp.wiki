@@ -1,0 +1,11 @@
+In this tutorial, we are going to learn the entire process of building an RGB lamp that can be controlled by your phone over Bluetooth. A high-level outline of what we will be learning:
+- Mechanical
+  - 3D Printing
+  - Concrete?
+  - Bendy rod?
+- Electrical
+  - Wiring
+- Software
+  - BLE
+  - SwiftUI App
+  - Firmware
