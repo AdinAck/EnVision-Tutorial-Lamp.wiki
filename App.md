@@ -18,25 +18,25 @@ Create a new XCode project, with the target being an iOS app.
 
 Navigate to the "Info" pane in target settings.
 
-![](../assets/project%20-%20info.png)
+![](assets/project%20-%20info.png)
 
 Then, click the small plus button at the bottom.
 
-![](../assets/project%20-%20plus.png)
+![](assets/project%20-%20plus.png)
 
 Look for "Privacy - Bluetooth Always Usage Description" and "Privacy - Bluetooth Peripheral Usage Description".
 
-![](../assets/project%20-%20attrs.png)
+![](assets/project%20-%20attrs.png)
 
 Find the attributes you just added, and set the value property to "Can this app communicate with Bluetooth peripherals?" and "Grant Bluetooth access" as shown.
 
-![](../assets/project%20-%20text.png)
+![](assets/project%20-%20text.png)
 
 ## Organizing
 
 Create the groups "Views" and "Models", populated as shown.
 
-![](../assets/project%20-%20organize.png)
+![](assets/project%20-%20organize.png)
 
 # Views and Models
 
@@ -120,7 +120,7 @@ struct PanelView_Previews: PreviewProvider {
 }
 ```
 
-This View will be a `NavigationView` as we want to use `NaviagtionLink` to allow for the traversal of pages.
+This View will be a `NavigationView` as we want to use `NavigationLink` to allow for the traversal of pages.
 
 Inside the `NavigationView` will will have a `List` of the items we which to display in the View, which are simply: a status text, a color picker, and a link to another page.
 
