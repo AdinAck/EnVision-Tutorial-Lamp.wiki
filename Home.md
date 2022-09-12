@@ -7,8 +7,8 @@ In this tutorial, we are going to learn the entire process of building an RGB la
   - Wiring
 - Software
   - [Bluetooth](https://github.com/AdinAck/EnVision-Tutorial-Lamp/wiki/Bluetooth)
-  - SwiftUI App
-  - Firmware
+  - [Firmware](https://github.com/AdinAck/EnVision-Tutorial-Lamp/wiki/Firmware)
+  - [SwiftUI App](https://github.com/AdinAck/EnVision-Tutorial-Lamp/wiki/App)
 
 ## Prerequisites
 
