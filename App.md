@@ -429,9 +429,7 @@ Then we check which variable to update with that value based on which characteri
 
 If you remember, back in [Beginning our Model](https://github.com/AdinAck/EnVision-Tutorial-Lamp/wiki/App#beginning-our-model), I mentioned that
 
-~~~
-we will have to manually inform the Views when `color` changes
-~~~
+> we will have to manually inform the Views when `color` changes >
 
 We are doing that here. As we receive a new value for R, G, or B, we know that the `color` attribute will need to be recomputed for the UI to reflect the change. To ensure this, we call `objectWillChange.send()`.
 
